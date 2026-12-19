@@ -156,48 +156,6 @@ void swapr(int *x, int *y)
 ### Step 10:
   Stop
 # Program:
-# Output:
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
-
-
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M5
-# IAPR-5- Module 5 - FoC
-# Ex.No:23
-   Implement a C program to demonstrate recursion by printing a sequence of even or odd numbers from a given lower limit to an upper limit, with each recursive call progressing by 2.
-# Date : 
-# Aim:
-  To implement a C program that uses a recursive function to print even or odd numbers in a specified range based on the starting value provided by the user.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>. 
-### Step 3:
-  Declare a recursive function `printEvenOdd(int cur, int limit)` to print numbers from `cur` to `limit` with a step of 2.
-### Step 4:
-  In the `main()` function, declare two integer variables: `lowerLimit` and `upperLimit`.
-### Step 5:
-  Prompt the user to enter the lower limit of the range.
-### Step 6:
-  Read and store the lower limit.
-### Step 7:
-  Prompt the user to enter the upper limit of the range.
-### Step 8:
-  Read and store the upper limit.
-### Step 9:
-  Display a message indicating that the even/odd numbers in the given range will be printed.
-### Step 10:
-  Call the recursive function `printEvenOdd(lowerLimit, upperLimit)`.
-### Step 11:
-  Inside the function `printEvenOdd(cur, limit)`:
-  - **Step 11.1:** If `cur > limit`, terminate the recursion.  
-  - **Step 11.2:** If `cur == limit`, print the value without a trailing comma.  
-  - **Step 11.3:** Otherwise, print the current value followed by a comma.  
-  - **Step 11.4:** Recursively call `printEvenOdd(cur + 2, limit)` to print the next number.
-### Step 12:
-  Stop
-# Program:
 
 #include <stdio.h>
 
@@ -257,47 +215,45 @@ int main()
 # Output:
 
 <img width="675" height="395" alt="image" src="https://github.com/user-attachments/assets/8e8d6cee-6a5e-42d1-aab9-f784887332ba" />
-
-
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M5
 # IAPR-5- Module 5 - FoC
-# Ex.No:24
-   Implement a C program that dynamically allocates memory using calloc(), accepts integer inputs from the user, computes their sum, and prints the sum.
+# Ex.No:23
+   Implement a C program to demonstrate recursion by printing a sequence of even or odd numbers from a given lower limit to an upper limit, with each recursive call progressing by 2.
 # Date : 
 # Aim:
-  To implement a C program that dynamically allocates memory for an array of integers using calloc(), accepts elements from the user, computes their sum, and displays the sum.
+  To implement a C program that uses a recursive function to print even or odd numbers in a specified range based on the starting value provided by the user.
 # Algorithm:
 ### Step 1:
   Start
 ### Step 2: 
   Include the standard input-output library: #include<stdio.h>. 
 ### Step 3:
-  a. Declare a pointer `ptr` to `int`.  
-  b. Declare integers `n`, `i`, and `sum` (initialize `sum = 0`).
+  Declare a recursive function `printEvenOdd(int cur, int limit)` to print numbers from `cur` to `limit` with a step of 2.
 ### Step 4:
-  Read the integer `n` from the user (the number of integers to be stored).
+  In the `main()` function, declare two integer variables: `lowerLimit` and `upperLimit`.
 ### Step 5:
-  Use the `calloc()` function to allocate memory for `n` integers:  
-  `ptr = calloc(n, sizeof(int))`
+  Prompt the user to enter the lower limit of the range.
 ### Step 6:
-  If `ptr` is not `NULL`, continue to the next step; otherwise, memory allocation failed (the program exits).
+  Read and store the lower limit.
 ### Step 7:
-  For each `i` from `0` to `n - 1`:  
-  a. Read an integer from the user.  
-  b. Store it at memory location `ptr + i`.
+  Prompt the user to enter the upper limit of the range.
 ### Step 8:
-  For each `i` from `0` to `n - 1`:  
-  a. Access the value stored at `ptr + i`.  
-  b. Add it to `sum`.
+  Read and store the upper limit.
 ### Step 9:
-  Print the value of `sum`.
+  Display a message indicating that the even/odd numbers in the given range will be printed.
 ### Step 10:
-  Call `free(ptr);` to release the memory allocated by `calloc()`.
+  Call the recursive function `printEvenOdd(lowerLimit, upperLimit)`.
 ### Step 11:
+  Inside the function `printEvenOdd(cur, limit)`:
+  - **Step 11.1:** If `cur > limit`, terminate the recursion.  
+  - **Step 11.2:** If `cur == limit`, print the value without a trailing comma.  
+  - **Step 11.3:** Otherwise, print the current value followed by a comma.  
+  - **Step 11.4:** Recursively call `printEvenOdd(cur + 2, limit)` to print the next number.
+### Step 12:
   Stop
 # Program:
 
@@ -371,40 +327,45 @@ int main()
 
 <img width="520" height="421" alt="image" src="https://github.com/user-attachments/assets/e9bcae52-0552-4bad-9a4a-53bf30900ef1" />
 
-
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M5
 # IAPR-5- Module 5 - FoC
-# Ex.No:25
-   Implement a C program that reads a set of integers into an array and displays the array elements using a user-defined function.
+# Ex.No:24
+   Implement a C program that dynamically allocates memory using calloc(), accepts integer inputs from the user, computes their sum, and prints the sum.
 # Date : 
 # Aim:
-  To implement a C program that reads integers into an array and displays the elements using a user-defined function.
+  To implement a C program that dynamically allocates memory for an array of integers using calloc(), accepts elements from the user, computes their sum, and displays the sum.
 # Algorithm:
 ### Step 1:
   Start
 ### Step 2: 
   Include the standard input-output library: #include<stdio.h>. 
 ### Step 3:
-  Declare the function prototype: `void displayArray(int *arr, int size);`
+  a. Declare a pointer `ptr` to `int`.  
+  b. Declare integers `n`, `i`, and `sum` (initialize `sum = 0`).
 ### Step 4:
-  In the `main()` function, declare an integer array of size 5 and a loop variable.
+  Read the integer `n` from the user (the number of integers to be stored).
 ### Step 5:
-  Prompt the user to enter the required number of integers.
+  Use the `calloc()` function to allocate memory for `n` integers:  
+  `ptr = calloc(n, sizeof(int))`
 ### Step 6:
-  Read the integers from the user and store them in the array using a loop.
+  If `ptr` is not `NULL`, continue to the next step; otherwise, memory allocation failed (the program exits).
 ### Step 7:
-  Call the `displayArray` function, passing the array and its size as arguments.
+  For each `i` from `0` to `n - 1`:  
+  a. Read an integer from the user.  
+  b. Store it at memory location `ptr + i`.
 ### Step 8:
-  Define the function `displayArray(int *arr, int size)` to print the array elements:  
-  - Loop through the array using either pointer arithmetic (`*(arr + i)`) or array indexing (`arr[i]`).  
-  - Print each element.
+  For each `i` from `0` to `n - 1`:  
+  a. Access the value stored at `ptr + i`.  
+  b. Add it to `sum`.
 ### Step 9:
-  Return to the `main()` function after displaying the array.
+  Print the value of `sum`.
 ### Step 10:
+  Call `free(ptr);` to release the memory allocated by `calloc()`.
+### Step 11:
   Stop
 # Program:
 
@@ -478,9 +439,112 @@ int main()
 }
 
 
+
 # Output:
 
+
 <img width="605" height="448" alt="image" src="https://github.com/user-attachments/assets/e57c3ff3-f2ba-460f-8336-07db3c23de99" />
+
+# Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
+
+
+# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M5
+# IAPR-5- Module 5 - FoC
+# Ex.No:25
+   Implement a C program that reads a set of integers into an array and displays the array elements using a user-defined function.
+# Date : 
+# Aim:
+  To implement a C program that reads integers into an array and displays the elements using a user-defined function.
+# Algorithm:
+### Step 1:
+  Start
+### Step 2: 
+  Include the standard input-output library: #include<stdio.h>. 
+### Step 3:
+  Declare the function prototype: `void displayArray(int *arr, int size);`
+### Step 4:
+  In the `main()` function, declare an integer array of size 5 and a loop variable.
+### Step 5:
+  Prompt the user to enter the required number of integers.
+### Step 6:
+  Read the integers from the user and store them in the array using a loop.
+### Step 7:
+  Call the `displayArray` function, passing the array and its size as arguments.
+### Step 8:
+  Define the function `displayArray(int *arr, int size)` to print the array elements:  
+  - Loop through the array using either pointer arithmetic (`*(arr + i)`) or array indexing (`arr[i]`).  
+  - Print each element.
+### Step 9:
+  Return to the `main()` function after displaying the array.
+### Step 10:
+  Stop
+# Program:
+
+#include <stdio.h>
+
+// Step 3: Function prototype
+
+void displayArray(int *arr, int size);
+
+int main()
+
+{
+
+    int arr[5];   // Step 4: Declare array of size 5
+    
+    int i;
+
+    // Step 5: Prompt user
+    
+    printf("Enter 5 integers:\n");
+
+    // Step 6: Read integers into the array
+    
+    for (i = 0; i < 5; i++)
+    
+    {
+    
+        scanf("%d", &arr[i]);
+    
+    }
+
+    
+    // Step 7: Call function to display array elements
+    
+    displayArray(arr, 5);
+
+    return 0;
+
+}
+
+// Step 8: Function definition
+
+void displayArray(int *arr, int size)
+
+{
+
+    int i;
+    
+    printf("The elements of the array are:\n");
+    
+    for (i = 0; i < size; i++)
+    
+    {
+    
+        printf("%d ", *(arr + i));  // Using pointer arithmetic
+    
+    }
+    
+    printf("\n");
+
+}
+
+
+# Output:
+
+<img width="480" height="341" alt="image" src="https://github.com/user-attachments/assets/44a7ddbd-dfbe-4623-bc68-71deb224b937" />
+
 
 
 # Result: 
