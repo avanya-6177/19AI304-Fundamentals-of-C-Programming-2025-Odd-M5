@@ -39,7 +39,63 @@
 ### Step 12: 
   Stop
 # Program:
+
+#include <stdio.h>
+
+// Step 3: Function prototypes
+void swapv(int x, int y);   // Call by value
+void swapr(int *x, int *y); // Call by reference
+
+int main()
+{
+    int a = 10, b = 20;
+
+    // Step 5: Before swap by value
+    printf("Before swapv(): a = %d, b = %d\n", a, b);
+
+    // Step 6: Swap using call by value
+    swapv(a, b);
+
+    // After swap by value
+    printf("After swapv(): a = %d, b = %d (unchanged)\n", a, b);
+
+    // Step 7: Before swap by reference
+    printf("Before swapr(): a = %d, b = %d\n", a, b);
+
+    // Step 8: Swap using call by reference
+    swapr(&a, &b);
+
+    // After swap by reference
+    printf("After swapr(): a = %d, b = %d (swapped)\n", a, b);
+
+    return 0;
+}
+
+// Step 10: Swap using call by value
+void swapv(int x, int y)
+{
+    int temp;
+    temp = x;
+    x = y;
+    y = temp;
+    printf("Inside swapv(): x = %d, y = %d (swapped inside function)\n", x, y);
+}
+
+// Step 11: Swap using call by reference
+void swapr(int *x, int *y)
+{
+    int temp;
+    temp = *x;
+    *x = *y;
+    *y = temp;
+    printf("Inside swapr(): *x = %d, *y = %d (swapped inside function)\n", *x, *y);
+}
+
+
 # Output:
+
+
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
